@@ -1,10 +1,10 @@
-%define major 3
+%define major 4
 %define libname %mklibname kddockwidgets-qt6
 %define devname %mklibname kddockwidgets-qt6 -d
 
 Name:		kddockwidgets
-Version:	2.4.1
-Release:	3
+Version:	2.5.1
+Release:	1
 Source0:	https://github.com/KDAB/KDDockWidgets/releases/download/v%{version}/kddockwidgets-%{version}.tar.gz
 Summary:	Dock Widget Framework for Qt
 URL:		https://github.com/KDAB/KDDockWidgets
